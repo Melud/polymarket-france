@@ -125432,6 +125432,228 @@
             "price": 0.0005
           }
         ]
+      },
+      {
+        "ts": "2026-12-11T20:56:01+00:00",
+        "volume": 202130447.885546,
+        "outcomes": [
+          {
+            "name": "Marine Le Pen",
+            "price": 0.429
+          },
+          {
+            "name": "David Lisnard",
+            "price": 0.318
+          },
+          {
+            "name": "Jean-Luc Mélenchon",
+            "price": 0.105
+          },
+          {
+            "name": "François Hollande",
+            "price": 0.0475
+          },
+          {
+            "name": "Jordan Bardella",
+            "price": 0.037
+          },
+          {
+            "name": "Édouard Philippe",
+            "price": 0.0175
+          },
+          {
+            "name": "Raphaël Glucksmann",
+            "price": 0.0175
+          },
+          {
+            "name": "Dominique de Villepin",
+            "price": 0.0135
+          },
+          {
+            "name": "Christine Lagarde",
+            "price": 0.0045
+          },
+          {
+            "name": "Emmanuel Macron",
+            "price": 0.0045
+          },
+          {
+            "name": "Gabriel Attal",
+            "price": 0.0025
+          },
+          {
+            "name": "Éric Zemmour",
+            "price": 0.0015
+          },
+          {
+            "name": "Bruno Retailleau",
+            "price": 0.0015
+          },
+          {
+            "name": "Sarah Knafo",
+            "price": 0.0015
+          },
+          {
+            "name": "Sébastien Lecornu",
+            "price": 0.0015
+          },
+          {
+            "name": "Teddy Riner",
+            "price": 0.0015
+          },
+          {
+            "name": "Sylvain Durif",
+            "price": 0.001
+          },
+          {
+            "name": "Xavier Bertrand",
+            "price": 0.0005
+          },
+          {
+            "name": "Laurent Wauquiez",
+            "price": 0.0005
+          },
+          {
+            "name": "François Ruffin",
+            "price": 0.0005
+          },
+          {
+            "name": "Marine Tondelier",
+            "price": 0.0005
+          },
+          {
+            "name": "Fabien Roussel",
+            "price": 0.0005
+          },
+          {
+            "name": "Olivier Faure",
+            "price": 0.0005
+          },
+          {
+            "name": "Ségolène Royal",
+            "price": 0.0005
+          },
+          {
+            "name": "François Asselineau",
+            "price": 0.0005
+          },
+          {
+            "name": "Clémentine Autain",
+            "price": 0.0005
+          },
+          {
+            "name": "Nicolas Dupont-Aignan",
+            "price": 0.0005
+          },
+          {
+            "name": "Michel Barnier",
+            "price": 0.0005
+          },
+          {
+            "name": "Valérie Pécresse",
+            "price": 0.0005
+          },
+          {
+            "name": "François Bayrou",
+            "price": 0.0005
+          },
+          {
+            "name": "Élisabeth Borne",
+            "price": 0.0005
+          },
+          {
+            "name": "Yaël Braun-Pivet",
+            "price": 0.0005
+          },
+          {
+            "name": "Jean Castex",
+            "price": 0.0005
+          },
+          {
+            "name": "Gérald Darmanin",
+            "price": 0.0005
+          },
+          {
+            "name": "Carole Delga",
+            "price": 0.0005
+          },
+          {
+            "name": "Bernard Cazeneuve",
+            "price": 0.0005
+          },
+          {
+            "name": "Manuel Bompard",
+            "price": 0.0005
+          },
+          {
+            "name": "Mathilde Panot",
+            "price": 0.0005
+          },
+          {
+            "name": "Juan Branco",
+            "price": 0.0005
+          },
+          {
+            "name": "Clémence Guetté",
+            "price": 0.0005
+          },
+          {
+            "name": "Karim Bouamrane",
+            "price": 0.0005
+          },
+          {
+            "name": "Lucie Castets",
+            "price": 0.0005
+          },
+          {
+            "name": "Yannick Jadot",
+            "price": 0.0005
+          },
+          {
+            "name": "François Baroin",
+            "price": 0.0005
+          },
+          {
+            "name": "Marion Maréchal",
+            "price": 0.0005
+          },
+          {
+            "name": "Natacha Polony",
+            "price": 0.0005
+          },
+          {
+            "name": "Anasse Kazib",
+            "price": 0.0005
+          },
+          {
+            "name": "Bruno Le Maire",
+            "price": 0.0005
+          },
+          {
+            "name": "Manuel Valls",
+            "price": 0.0005
+          },
+          {
+            "name": "Jean-Marc Jancovici",
+            "price": 0.0005
+          },
+          {
+            "name": "Philippe Poutou",
+            "price": 0.0005
+          },
+          {
+            "name": "Patrick Sébastien",
+            "price": 0.0005
+          },
+          {
+            "name": "Florian Philippot",
+            "price": 0.0005
+          },
+          {
+            "name": "Francis Lalanne",
+            "price": 0.0005
+          }
+        ]
       }
     ],
     "style": "candidates",
@@ -205279,6 +205501,160 @@
             "price": 0.0105
           }
         ]
+      },
+      {
+        "ts": "2026-12-11T20:56:01+00:00",
+        "volume": 777507.119075,
+        "outcomes": [
+          {
+            "name": "Marine Le Pen",
+            "price": 0.875
+          },
+          {
+            "name": "David Lisnard",
+            "price": 0.5365
+          },
+          {
+            "name": "Jean-Luc Mélenchon",
+            "price": 0.415
+          },
+          {
+            "name": "François Hollande",
+            "price": 0.078
+          },
+          {
+            "name": "Jordan Bardella",
+            "price": 0.065
+          },
+          {
+            "name": "Raphaël Glucksmann",
+            "price": 0.0635
+          },
+          {
+            "name": "Édouard Philippe",
+            "price": 0.0505
+          },
+          {
+            "name": "Sarah Knafo",
+            "price": 0.047
+          },
+          {
+            "name": "Bruno Retailleau",
+            "price": 0.0455
+          },
+          {
+            "name": "Olivier Faure",
+            "price": 0.035
+          },
+          {
+            "name": "Christine Lagarde",
+            "price": 0.034
+          },
+          {
+            "name": "Gabriel Attal",
+            "price": 0.0325
+          },
+          {
+            "name": "Bernard Cazeneuve",
+            "price": 0.0325
+          },
+          {
+            "name": "Mathilde Panot",
+            "price": 0.03
+          },
+          {
+            "name": "Dominique de Villepin",
+            "price": 0.0295
+          },
+          {
+            "name": "Carole Delga",
+            "price": 0.029
+          },
+          {
+            "name": "Manuel Bompard",
+            "price": 0.029
+          },
+          {
+            "name": "Juan Branco",
+            "price": 0.0265
+          },
+          {
+            "name": "Gérald Darmanin",
+            "price": 0.024
+          },
+          {
+            "name": "Élisabeth Borne",
+            "price": 0.0235
+          },
+          {
+            "name": "Valérie Pécresse",
+            "price": 0.0225
+          },
+          {
+            "name": "François Asselineau",
+            "price": 0.0215
+          },
+          {
+            "name": "Jean Castex",
+            "price": 0.0215
+          },
+          {
+            "name": "Michel Barnier",
+            "price": 0.0205
+          },
+          {
+            "name": "François Bayrou",
+            "price": 0.0205
+          },
+          {
+            "name": "Nicolas Dupont-Aignan",
+            "price": 0.0195
+          },
+          {
+            "name": "Fabien Roussel",
+            "price": 0.019
+          },
+          {
+            "name": "Yaël Braun-Pivet",
+            "price": 0.019
+          },
+          {
+            "name": "Éric Zemmour",
+            "price": 0.0185
+          },
+          {
+            "name": "Laurent Wauquiez",
+            "price": 0.0185
+          },
+          {
+            "name": "Sébastien Lecornu",
+            "price": 0.018
+          },
+          {
+            "name": "Marine Tondelier",
+            "price": 0.017
+          },
+          {
+            "name": "Clémentine Autain",
+            "price": 0.0155
+          },
+          {
+            "name": "Xavier Bertrand",
+            "price": 0.014
+          },
+          {
+            "name": "Ségolène Royal",
+            "price": 0.0135
+          },
+          {
+            "name": "Clémence Guetté",
+            "price": 0.0125
+          },
+          {
+            "name": "François Ruffin",
+            "price": 0.0105
+          }
+        ]
       }
     ],
     "style": "candidates",
@@ -227584,6 +227960,52 @@
             "price": 0.0
           }
         ]
+      },
+      {
+        "ts": "2026-12-11T20:56:01+00:00",
+        "volume": 103201.172486,
+        "outcomes": [
+          {
+            "name": "Raphael Glucksmann",
+            "price": 1.0
+          },
+          {
+            "name": "Segolene Royal",
+            "price": 0.0
+          },
+          {
+            "name": "Olivier Faure",
+            "price": 0.0
+          },
+          {
+            "name": "Philippe Brun",
+            "price": 0.0
+          },
+          {
+            "name": "Karim Bouamrane",
+            "price": 0.0
+          },
+          {
+            "name": "Francois Hollande",
+            "price": 0.0
+          },
+          {
+            "name": "Boris Vallaud",
+            "price": 0.0
+          },
+          {
+            "name": "Jérôme Guedj",
+            "price": 0.0
+          },
+          {
+            "name": "Bernard Cazeneuve",
+            "price": 0.0
+          },
+          {
+            "name": "Carole Delga",
+            "price": 0.0
+          }
+        ]
       }
     ],
     "style": "candidates",
@@ -235658,6 +236080,20 @@
           {
             "name": "No",
             "price": 0.145
+          }
+        ]
+      },
+      {
+        "ts": "2026-12-11T20:56:01+00:00",
+        "volume": 42363.162409,
+        "outcomes": [
+          {
+            "name": "Yes",
+            "price": 0.914
+          },
+          {
+            "name": "No",
+            "price": 0.086
           }
         ]
       }
@@ -344382,6 +344818,208 @@
             "price": 0.0035
           }
         ]
+      },
+      {
+        "ts": "2026-12-11T20:56:01+00:00",
+        "volume": 1047094.836733,
+        "outcomes": [
+          {
+            "name": "Jean-Luc Mélenchon",
+            "price": 0.9615
+          },
+          {
+            "name": "Nathalie Arthaud",
+            "price": 0.93
+          },
+          {
+            "name": "David Lisnard",
+            "price": 0.915
+          },
+          {
+            "name": "Marine Le Pen",
+            "price": 0.905
+          },
+          {
+            "name": "Fabien Roussel",
+            "price": 0.865
+          },
+          {
+            "name": "Raphaël Glucksmann",
+            "price": 0.78
+          },
+          {
+            "name": "Nicolas Dupont-Aignan",
+            "price": 0.675
+          },
+          {
+            "name": "Éric Zemmour",
+            "price": 0.64
+          },
+          {
+            "name": "Jean Lassalle",
+            "price": 0.44
+          },
+          {
+            "name": "Dominique de Villepin",
+            "price": 0.375
+          },
+          {
+            "name": "Édouard Philippe",
+            "price": 0.355
+          },
+          {
+            "name": "François Hollande",
+            "price": 0.355
+          },
+          {
+            "name": "Natacha Polony",
+            "price": 0.29
+          },
+          {
+            "name": "Teddy Riner",
+            "price": 0.1295
+          },
+          {
+            "name": "Gabriel Attal",
+            "price": 0.125
+          },
+          {
+            "name": "Matthieu Pigasse",
+            "price": 0.1095
+          },
+          {
+            "name": "Sarah Knafo",
+            "price": 0.0895
+          },
+          {
+            "name": "Bruno Retailleau",
+            "price": 0.085
+          },
+          {
+            "name": "Jordan Bardella",
+            "price": 0.081
+          },
+          {
+            "name": "Xavier Bertrand",
+            "price": 0.0715
+          },
+          {
+            "name": "François Asselineau",
+            "price": 0.065
+          },
+          {
+            "name": "Juan Branco",
+            "price": 0.0565
+          },
+          {
+            "name": "Bernard Cazeneuve",
+            "price": 0.0535
+          },
+          {
+            "name": "Élisabeth Borne",
+            "price": 0.038
+          },
+          {
+            "name": "Manuel Valls",
+            "price": 0.038
+          },
+          {
+            "name": "Bally Bagayoko",
+            "price": 0.0375
+          },
+          {
+            "name": "François Bayrou",
+            "price": 0.037
+          },
+          {
+            "name": "Marine Tondelier",
+            "price": 0.036
+          },
+          {
+            "name": "Manuel Bompard",
+            "price": 0.036
+          },
+          {
+            "name": "Philippe de Villiers",
+            "price": 0.036
+          },
+          {
+            "name": "François Ruffin",
+            "price": 0.035
+          },
+          {
+            "name": "Sébastien Lecornu",
+            "price": 0.035
+          },
+          {
+            "name": "Jean-Michel Fauvergue",
+            "price": 0.035
+          },
+          {
+            "name": "Christine Lagarde",
+            "price": 0.034
+          },
+          {
+            "name": "Michel-Edouard Leclerc",
+            "price": 0.0335
+          },
+          {
+            "name": "Carole Delga",
+            "price": 0.032
+          },
+          {
+            "name": "Jérôme Guedj",
+            "price": 0.032
+          },
+          {
+            "name": "Laurent Wauquiez",
+            "price": 0.031
+          },
+          {
+            "name": "Michel Barnier",
+            "price": 0.031
+          },
+          {
+            "name": "Olivier Faure",
+            "price": 0.026
+          },
+          {
+            "name": "Gérald Darmanin",
+            "price": 0.026
+          },
+          {
+            "name": "Yaël Braun-Pivet",
+            "price": 0.0255
+          },
+          {
+            "name": "Clémentine Autain",
+            "price": 0.0245
+          },
+          {
+            "name": "Ségolène Royal",
+            "price": 0.024
+          },
+          {
+            "name": "Mathilde Panot",
+            "price": 0.024
+          },
+          {
+            "name": "Delphine Batho",
+            "price": 0.024
+          },
+          {
+            "name": "Jean Castex",
+            "price": 0.0165
+          },
+          {
+            "name": "Valérie Pécresse",
+            "price": 0.015
+          },
+          {
+            "name": "Karim Bouamrane",
+            "price": 0.0035
+          }
+        ]
       }
     ],
     "source": "polymarket"
@@ -395423,6 +396061,96 @@
             "price": 0.0015
           }
         ]
+      },
+      {
+        "ts": "2026-12-11T20:56:01+00:00",
+        "volume": 157777.91896200003,
+        "outcomes": [
+          {
+            "name": "Éric Zemmour",
+            "price": 1.0
+          },
+          {
+            "name": "Gabriel Attal",
+            "price": 1.0
+          },
+          {
+            "name": "Olivier Faure",
+            "price": 1.0
+          },
+          {
+            "name": "Raphaël Glucksmann",
+            "price": 1.0
+          },
+          {
+            "name": "Jean-Luc Mélenchon",
+            "price": 1.0
+          },
+          {
+            "name": "Dominique de Villepin",
+            "price": 1.0
+          },
+          {
+            "name": "Marine Le Pen",
+            "price": 1.0
+          },
+          {
+            "name": "Michel Barnier",
+            "price": 0.0615
+          },
+          {
+            "name": "Bernard Cazeneuve",
+            "price": 0.0495
+          },
+          {
+            "name": "François Hollande",
+            "price": 0.046
+          },
+          {
+            "name": "Jean Castex",
+            "price": 0.0315
+          },
+          {
+            "name": "Yaël Braun-Pivet",
+            "price": 0.028
+          },
+          {
+            "name": "François Bayrou",
+            "price": 0.023
+          },
+          {
+            "name": "Manuel Bompard",
+            "price": 0.02
+          },
+          {
+            "name": "Sébastien Lecornu",
+            "price": 0.019
+          },
+          {
+            "name": "Jordan Bardella",
+            "price": 0.0105
+          },
+          {
+            "name": "Valérie Pécresse",
+            "price": 0.006
+          },
+          {
+            "name": "Carole Delga",
+            "price": 0.0055
+          },
+          {
+            "name": "Gérald Darmanin",
+            "price": 0.005
+          },
+          {
+            "name": "Élisabeth Borne",
+            "price": 0.0015
+          },
+          {
+            "name": "Mathilde Panot",
+            "price": 0.0015
+          }
+        ]
       }
     ],
     "source": "polymarket"
@@ -415730,6 +416458,48 @@
           {
             "name": "December 31, 2026",
             "price": 0.06
+          },
+          {
+            "name": "July 31, 2026",
+            "price": 0.0
+          },
+          {
+            "name": "September 30, 2026",
+            "price": 0.0
+          },
+          {
+            "name": "August 31, 2026",
+            "price": 0.0
+          },
+          {
+            "name": "December 31, 2025",
+            "price": 0.0
+          },
+          {
+            "name": "October 31",
+            "price": 0.0
+          },
+          {
+            "name": "November 30",
+            "price": 0.0
+          },
+          {
+            "name": "June 30, 2026",
+            "price": 0.0
+          },
+          {
+            "name": "October 31, 2026",
+            "price": 0.0
+          }
+        ]
+      },
+      {
+        "ts": "2026-12-11T20:56:01+00:00",
+        "volume": 400804.999631,
+        "outcomes": [
+          {
+            "name": "December 31, 2026",
+            "price": 0.0365
           },
           {
             "name": "July 31, 2026",
@@ -516770,6 +517540,136 @@
             "price": 0.001
           }
         ]
+      },
+      {
+        "ts": "2026-12-11T20:56:02+00:00",
+        "volume": 11410860.25,
+        "outcomes": [
+          {
+            "name": "Marine Le Pen",
+            "price": 0.43
+          },
+          {
+            "name": "David Lisnard",
+            "price": 0.34
+          },
+          {
+            "name": "Jean-Luc Mélenchon",
+            "price": 0.091
+          },
+          {
+            "name": "François Hollande",
+            "price": 0.03
+          },
+          {
+            "name": "Jordan Bardella",
+            "price": 0.02
+          },
+          {
+            "name": "Raphaël Glucksmann",
+            "price": 0.02
+          },
+          {
+            "name": "Édouard Philippe",
+            "price": 0.019
+          },
+          {
+            "name": "Christine Lagarde",
+            "price": 0.01
+          },
+          {
+            "name": "Teddy Riner",
+            "price": 0.01
+          },
+          {
+            "name": "Dominique de Villepin",
+            "price": 0.009
+          },
+          {
+            "name": "François Ruffin",
+            "price": 0.006
+          },
+          {
+            "name": "Gérald Darmanin",
+            "price": 0.004
+          },
+          {
+            "name": "Carole Delga",
+            "price": 0.004
+          },
+          {
+            "name": "Éric Zemmour",
+            "price": 0.003
+          },
+          {
+            "name": "Michel Barnier",
+            "price": 0.003
+          },
+          {
+            "name": "Bruno Retailleau",
+            "price": 0.003
+          },
+          {
+            "name": "Gabriel Attal",
+            "price": 0.003
+          },
+          {
+            "name": "Sébastien Lecornu",
+            "price": 0.003
+          },
+          {
+            "name": "Sarah Knafo",
+            "price": 0.003
+          },
+          {
+            "name": "Xavier Bertrand",
+            "price": 0.002
+          },
+          {
+            "name": "Yaël Braun-Pivet",
+            "price": 0.002
+          },
+          {
+            "name": "Valérie Pécresse",
+            "price": 0.001
+          },
+          {
+            "name": "Laurent Wauquiez",
+            "price": 0.001
+          },
+          {
+            "name": "Élisabeth Borne",
+            "price": 0.001
+          },
+          {
+            "name": "Jean Castex",
+            "price": 0.001
+          },
+          {
+            "name": "Bruno Le Maire",
+            "price": 0.001
+          },
+          {
+            "name": "François Bayrou",
+            "price": 0.001
+          },
+          {
+            "name": "Bernard Cazeneuve",
+            "price": 0.001
+          },
+          {
+            "name": "Olivier Faure",
+            "price": 0.001
+          },
+          {
+            "name": "Manuel Bompard",
+            "price": 0.001
+          },
+          {
+            "name": "Mathilde Panot",
+            "price": 0.001
+          }
+        ]
       }
     ],
     "pairs_with": "next-french-presidential-election"
@@ -544858,6 +545758,72 @@
           {
             "name": "David Lisnard",
             "price": 0.6
+          },
+          {
+            "name": "Jean-Luc Mélenchon",
+            "price": 0.38
+          },
+          {
+            "name": "Gabriel Attal",
+            "price": 0.16
+          },
+          {
+            "name": "Raphaël Glucksmann",
+            "price": 0.09
+          },
+          {
+            "name": "Dominique de Villepin",
+            "price": 0.08
+          },
+          {
+            "name": "Bernard Cazeneuve",
+            "price": 0.08
+          },
+          {
+            "name": "Jordan Bardella",
+            "price": 0.07
+          },
+          {
+            "name": "François Hollande",
+            "price": 0.07
+          },
+          {
+            "name": "Bruno Retailleau",
+            "price": 0.06
+          },
+          {
+            "name": "Sébastien Lecornu",
+            "price": 0.06
+          },
+          {
+            "name": "Élisabeth Borne",
+            "price": 0.06
+          },
+          {
+            "name": "Christine Lagarde",
+            "price": 0.06
+          },
+          {
+            "name": "Olivier Faure",
+            "price": 0.05
+          },
+          {
+            "name": "Édouard Philippe",
+            "price": 0.04
+          }
+        ]
+      },
+      {
+        "ts": "2026-12-11T20:56:02+00:00",
+        "volume": 39995.38,
+        "outcomes": [
+          {
+            "name": "Marine Le Pen",
+            "price": 0.92
+          },
+          {
+            "name": "David Lisnard",
+            "price": 0.58
           },
           {
             "name": "Jean-Luc Mélenchon",
@@ -592690,6 +593656,124 @@
             "price": 0.0
           }
         ]
+      },
+      {
+        "ts": "2026-12-11T20:56:02+00:00",
+        "volume": 41133.34,
+        "outcomes": [
+          {
+            "name": "Marine Le Pen",
+            "price": 0.9
+          },
+          {
+            "name": "Nathalie Arthaud",
+            "price": 0.88
+          },
+          {
+            "name": "Jean-Luc Mélenchon",
+            "price": 0.87
+          },
+          {
+            "name": "David Lisnard",
+            "price": 0.85
+          },
+          {
+            "name": "Fabien Roussel",
+            "price": 0.84
+          },
+          {
+            "name": "Raphaël Glucksmann",
+            "price": 0.78
+          },
+          {
+            "name": "Nicolas Dupont-Aignan",
+            "price": 0.68
+          },
+          {
+            "name": "Éric Zemmour",
+            "price": 0.66
+          },
+          {
+            "name": "Jean Lassalle",
+            "price": 0.48
+          },
+          {
+            "name": "Dominique de Villepin",
+            "price": 0.42
+          },
+          {
+            "name": "Édouard Philippe",
+            "price": 0.37
+          },
+          {
+            "name": "François Hollande",
+            "price": 0.36
+          },
+          {
+            "name": "Natacha Polony",
+            "price": 0.25
+          },
+          {
+            "name": "Teddy Riner",
+            "price": 0.23
+          },
+          {
+            "name": "Gabriel Attal",
+            "price": 0.15
+          },
+          {
+            "name": "Bruno Retailleau",
+            "price": 0.15
+          },
+          {
+            "name": "François Asselineau",
+            "price": 0.1
+          },
+          {
+            "name": "Christine Lagarde",
+            "price": 0.09
+          },
+          {
+            "name": "Clémentine Autain",
+            "price": 0.08
+          },
+          {
+            "name": "Gérald Darmanin",
+            "price": 0.08
+          },
+          {
+            "name": "Marine Tondelier",
+            "price": 0.07
+          },
+          {
+            "name": "Jérôme Guedj",
+            "price": 0.05
+          },
+          {
+            "name": "Jordan Bardella",
+            "price": 0.04
+          },
+          {
+            "name": "Olivier Faure",
+            "price": 0.04
+          },
+          {
+            "name": "Bernard Cazeneuve",
+            "price": 0.04
+          },
+          {
+            "name": "Karim Bouamrane",
+            "price": 0.03
+          },
+          {
+            "name": "François Ruffin",
+            "price": 0.02
+          },
+          {
+            "name": "Xavier Bertrand",
+            "price": 0.0
+          }
+        ]
       }
     ],
     "pairs_with": "2027-french-presidential-election-who-will-be-on-the-ballot"
@@ -602296,6 +603380,11 @@
       },
       {
         "ts": "2026-12-11T03:31:40+00:00",
+        "volume": 24246.989999999998,
+        "outcomes": []
+      },
+      {
+        "ts": "2026-12-11T20:56:02+00:00",
         "volume": 24246.989999999998,
         "outcomes": []
       }
@@ -675399,6 +676488,152 @@
             "price": 0.00015433330100298392
           }
         ]
+      },
+      {
+        "ts": "2026-12-11T20:56:03+00:00",
+        "volume": 64995.252188133,
+        "outcomes": [
+          {
+            "name": "Marine Le Pen",
+            "price": 0.4297101898313085
+          },
+          {
+            "name": "David Lisnard",
+            "price": 0.34000000000000014
+          },
+          {
+            "name": "Jean-Luc Mélenchon",
+            "price": 0.09429137301188023
+          },
+          {
+            "name": "François Hollande",
+            "price": 0.038562964706222454
+          },
+          {
+            "name": "Raphaël Glucksmann",
+            "price": 0.018342382173140603
+          },
+          {
+            "name": "Édouard Philippe",
+            "price": 0.013332249266295598
+          },
+          {
+            "name": "Jordan Bardella",
+            "price": 0.01292040304080461
+          },
+          {
+            "name": "Dominique de Villepin",
+            "price": 0.012515151519567275
+          },
+          {
+            "name": "Christine Lagarde",
+            "price": 0.008653256691641508
+          },
+          {
+            "name": "Gabriel Attal",
+            "price": 0.004491182507380736
+          },
+          {
+            "name": "Michel Barnier",
+            "price": 0.0020349719007299095
+          },
+          {
+            "name": "Gérard Larcher",
+            "price": 0.0019618385907316876
+          },
+          {
+            "name": "Eric Zemmour",
+            "price": 0.001148762162880529
+          },
+          {
+            "name": "Marine Tondelier",
+            "price": 0.0009730664242657117
+          },
+          {
+            "name": "Olivier Faure",
+            "price": 0.0008931759345453315
+          },
+          {
+            "name": "Gérald Darmanin",
+            "price": 0.0008461460433310913
+          },
+          {
+            "name": "Marion Maréchal",
+            "price": 0.0007042092953469047
+          },
+          {
+            "name": "Ségolène Royal",
+            "price": 0.0006536126148121965
+          },
+          {
+            "name": "Nicolas Sarkozy",
+            "price": 0.0006301375703380537
+          },
+          {
+            "name": "Bernard Cazeneuve",
+            "price": 0.0005549617685147417
+          },
+          {
+            "name": "Carole Delga",
+            "price": 0.00043587835418908545
+          },
+          {
+            "name": "Manon Aubry",
+            "price": 0.0004286520763475578
+          },
+          {
+            "name": "Christiane Taubira",
+            "price": 0.00035884149859045597
+          },
+          {
+            "name": "Marie Toussaint",
+            "price": 0.00035630787389843565
+          },
+          {
+            "name": "Eva Joly",
+            "price": 0.0003493715287187944
+          },
+          {
+            "name": "Cécile Duflot",
+            "price": 0.0003386564472465863
+          },
+          {
+            "name": "Francois Ruffin",
+            "price": 0.0003322410850215711
+          },
+          {
+            "name": "Philippe Poutou",
+            "price": 0.00033150154533773146
+          },
+          {
+            "name": "François-Xavier Bellamy",
+            "price": 0.0003287700559287392
+          },
+          {
+            "name": "Alain Coulombel",
+            "price": 0.00032828565631757715
+          },
+          {
+            "name": "Nathalie Arthaud",
+            "price": 0.0003191724935543529
+          },
+          {
+            "name": "Bruno Le Maire",
+            "price": 0.00028043120034679106
+          },
+          {
+            "name": "Laurent Wauquiez",
+            "price": 0.0002646314077902342
+          },
+          {
+            "name": "Emmanuel Macron",
+            "price": 0.00021912145572495215
+          },
+          {
+            "name": "Xavier Bertrand",
+            "price": 0.00015022719318175183
+          }
+        ]
       }
     ]
   },
@@ -707907,6 +709142,88 @@
           {
             "name": "David Lisnard",
             "price": 0.5099999999999999
+          },
+          {
+            "name": "Jean-Luc Mélenchon",
+            "price": 0.38
+          },
+          {
+            "name": "Jordan Bardella",
+            "price": 0.04520405395918988
+          },
+          {
+            "name": "François Hollande",
+            "price": 0.040222793754862866
+          },
+          {
+            "name": "Edouard Philippe",
+            "price": 0.04012278378355807
+          },
+          {
+            "name": "Gabriel Attal",
+            "price": 0.039500105351777344
+          },
+          {
+            "name": "Dominique de Villepin",
+            "price": 0.03775928765212249
+          },
+          {
+            "name": "Bruno Retailleau",
+            "price": 0.035540263348039204
+          },
+          {
+            "name": "Xavier Bertrand",
+            "price": 0.03489668371115279
+          },
+          {
+            "name": "Laurent Wauquiez",
+            "price": 0.03473730772514681
+          },
+          {
+            "name": "Raphaël Glucksmann",
+            "price": 0.03365573250304564
+          },
+          {
+            "name": "Teddy Riner",
+            "price": 0.032410043958827815
+          },
+          {
+            "name": "Christine de Lagarde",
+            "price": 0.030000000000000034
+          },
+          {
+            "name": "Sarah Knafo",
+            "price": 0.01400715205183766
+          },
+          {
+            "name": "Bernard Cazeneuve",
+            "price": 0.01348741861528104
+          },
+          {
+            "name": "François Ruffin",
+            "price": 0.01136478860625708
+          },
+          {
+            "name": "Fabien Roussel",
+            "price": 0.010756729564181196
+          },
+          {
+            "name": "Éric Zemmour",
+            "price": 0.01042763656997573
+          }
+        ]
+      },
+      {
+        "ts": "2026-12-11T20:56:03+00:00",
+        "volume": 40780.06474453638,
+        "outcomes": [
+          {
+            "name": "Marine Le Pen",
+            "price": 0.9254438276716019
+          },
+          {
+            "name": "David Lisnard",
+            "price": 0.52
           },
           {
             "name": "Jean-Luc Mélenchon",
